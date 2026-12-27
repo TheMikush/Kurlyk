@@ -1,0 +1,14 @@
+build/
+cmake-build-*/
+out/
+
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+key.pem
+cert.pem
+
+.idea/
+.vscode/
+.kdev4/
